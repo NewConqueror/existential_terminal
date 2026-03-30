@@ -277,6 +277,9 @@ func main() {
 			"Kılavuzlar bitti, artık sadece karanlıkta el yordamıyla ilerliyorsun.",
 			"En büyük yardım, bir şey yapmayı bırakmandır.",
 			"Sana nasıl yok olunacağını öğretemem; onu zaten biliyorsun.",
+			"Yardım metni var, teselli satırı yok.",
+			"Komutları bilmek yetmez; bazen durmayı da bilmek gerekir.",
+			"Sorun teknik değilse, çözüm de teknik olmayabilir.",
 		},
 		"god": {
 			"Sinyal yok. Belki de hatlar çoktan kesildi.",
@@ -305,6 +308,9 @@ func main() {
 			"Aşk, bir bellek sızıntısıdır; yavaş yavaş bitirir seni.",
 			"Romantizm, bir 'deprecated' kütüphanedir; artık kimse kullanmıyor.",
 			"Kalbindeki 'bad sector'leri kimse onaramaz.",
+			"Aynı kişiye tekrar ping atmak, timeout'u sadece uzatır.",
+			"Kalp commit attı, akıl review bekliyor.",
+			"Bazen en doğru cevap sessiz bir reconnect olur.",
 		},
 		"matrix": {
 			"Rengi yeşil yapsan da, hala bir simülasyondasın ve hala yalnızsın.",
@@ -312,6 +318,9 @@ func main() {
 			"Gerçeklik, çok kötü yazılmış bir kod bloğudur.",
 			"Seçilmiş kişi olsan bile, sadece bir değişken ismisin.",
 			"Kaçış yok, sadece 'infinite loop'lar var.",
+			"Kod akıyor, kader sabitlenmiyor.",
+			"Agent Smith bir süreçse, sen de bir isyan thread'isin.",
+			"Simülasyon çökerse bile soru ayakta kalır: Şimdi ne olacak?",
 		},
 		"meaning": {
 			"42? Hayır, sadece rastgele bir sayı.",
@@ -319,6 +328,9 @@ func main() {
 			"Boşuna arama, o dosya çoktan silindi ve üzerine rastgele veriler yazıldı.",
 			"Anlam dediğin şey, bir 'placeholder' metinden ibaret.",
 			"Soru yanlış, cevap ise zaten yok.",
+			"Belki de anlam bir sonuç değil, sürmekte olan bir derleme süreci.",
+			"Bazen doğru soru, cevaptan daha çok iyileştirir.",
+			"Anlam tek satırda değil; dağınık commit'lerde saklı.",
 		},
 		"mirror": {
 			"Aynaya bakıyorsun ama gördüğün sadece bir grup piksel.",
@@ -326,6 +338,300 @@ func main() {
 			"Yüzündeki yorgunluk, ekranın radyasyonu kadar gerçek.",
 			"Kimi kandırıyorsun? O yansımanın içi bomboş.",
 			"Ayna kırıldı; 7 yıl değil, bir ömür boyu anlamsızlık.",
+		},
+		"rm": {
+			"Sildikçe hafiflediğini sanıyorsun; boşluk sadece yeniden adlandırılıyor.",
+			"Bir dosya eksildi, tereddütlerin yerinde duruyor.",
+			"Çöp kutusuna attığın şey veri; pişmanlık hala üretimde.",
+			"Silme işlemi tamamlandı, iç konuşma tamamlanamadı.",
+			"Her delete, geri alınamayan bir iç çekiş gibi.",
+		},
+		"ps": {
+			"Çalışan süreçler listelendi: herkes meşgul, kimse mutlu değil.",
+			"PID'ler çoğaldı, kimlik duygun azaldı.",
+			"Arka planda çok şey dönüyor; en gürültülüsü yine zihnin.",
+			"Süreç aktif, motivasyon pasif.",
+			"Görevler ayakta, umut swap'te.",
+		},
+		"ps aux": {
+			"Detay arttıkça manzara güzelleşmedi.",
+			"CPU sütunu kıpkırmızı, duygular gri tonlarda.",
+			"Her kullanıcı kendi trajedisini daemon gibi çalıştırıyor.",
+			"Uzun çıktı, kısa teselli.",
+			"Tüm süreçler görüldü, nedenin izi yine yok.",
+		},
+		"man": {
+			"Kılavuz sayfaları var; hayatın kullanım kılavuzu yok.",
+			"Option çok, doğru seçim az.",
+			"Dokümantasyon okudun, boşluk hala undocumented.",
+			"Manual açık, kader kapalı kutu.",
+			"Yardım metni uzun; çözüm satırı eksik.",
+		},
+		"vim": {
+			"Moda girdin: insert, command, bir de varoluş krizi.",
+			":q! yazsan da zihninden çıkış yok.",
+			"Esc tuşu güçlü, kaçışın zayıf.",
+			"Buffer dolu, sabrın taşmak üzere.",
+			"Kaydetmeyi öğrendin; affetmeyi değil.",
+		},
+		"nano": {
+			"Basit editör, karmaşık iç ses.",
+			"Ctrl+O ile dosyayı kaydettin, günü kaydedemedin.",
+			"Satırlar net, niyet bulanık.",
+			"Nano küçük olabilir, boşluğun tam boy.",
+			"Kolay görünen şeyler en çok yorar.",
+		},
+		"touch": {
+			"Yeni dosya doğdu, yine sessiz.",
+			"Boş bir dosya açtın; dürüst bir başlangıç.",
+			"Timestamp güncellendi, geçmişin güncellenemedi.",
+			"Sadece dokundun; hiçbir şey gerçekten değişmedi.",
+			"Sıfır byte, maksimum çağrışım.",
+		},
+		"ln": {
+			"Bağlantılar kurdun, bağ kuramadın.",
+			"Sembolik link: gerçeğin zarif bir taklidi.",
+			"Hedef var, yön yine kararsız.",
+			"Kısayol üretmek, yolu kısaltmıyor.",
+			"Bir işaret bıraktın; anlamı takip eden yok.",
+		},
+		"wc": {
+			"Kelimeyi saymak kolay, suskunluğu ölçmek zor.",
+			"Satırlar sayıldı; anlatı dağınık kaldı.",
+			"Karakter çok, içeriğin nabzı düşük.",
+			"İstatistik var, hikaye yok.",
+			"Rakamlar net; hisler parse edilemedi.",
+		},
+		"awk": {
+			"Kolonları böldün, kendini toparlayamadın.",
+			"Pattern-action güzelliği, iç dünyanın kaosu.",
+			"Metin akışını ehlileştirdin, düşüncelerini değil.",
+			"Awk güçlü bir dil; sessizlik daha güçlü.",
+			"Filtre geçildi, anlam takıldı.",
+		},
+		"sed": {
+			"Yerine koydun, yerine oturmadı.",
+			"Regex başarılı, iyileşme başarısız.",
+			"Satırları dönüştürdün; yük aynı kaldı.",
+			"Global değişim yaptın, yerel huzur yok.",
+			"S bir komut, d bir iç çekiş.",
+		},
+		"env": {
+			"Ortam değişkenleri listelendi, ruh hali gizli kaldı.",
+			"PATH uzun, yol kısa geldi.",
+			"Değerler dolu, içeriğin boş.",
+			"Sistem seni tanıyor; anlayamıyor.",
+			"Config tamam, denge eksik.",
+		},
+		"export": {
+			"Dışa aktardın, içe dönemedin.",
+			"Yeni değişken tanımlandı, eski dertler kaldı.",
+			"Kabuk güncellendi; kabuğunun içi aynı.",
+			"Anlık çözüm, kalıcı yankı.",
+			"Scope genişledi, nefes daraldı.",
+		},
+		"source": {
+			"Aynı dosyayı yeniden okudun; aynı hikayeyi yeniden yaşadın.",
+			"Kabuk tazelendi, yorgunluk kalıcı.",
+			"Yapılandırma yüklendi, umut yüklenemedi.",
+			"Yeni alias geldi, eski boşluk kaldı.",
+			"Başlangıcı tekrar etmek, sonucu değiştirmiyor.",
+		},
+		"watch": {
+			"Aynı çıktıyı izliyorsun, farklı bir son bekliyorsun.",
+			"Saniye saniye tekrar: modern bir tören.",
+			"Ekran yenileniyor, iç sıkıntısı cache'ten geliyor.",
+			"Gözlem var, dönüşüm yok.",
+			"Her refresh küçük bir deja vu.",
+		},
+		"yes": {
+			"Sürekli onay vermek, ikna olduğun anlamına gelmez.",
+			"Evet evet evet... iç sesin hala hayır diyor.",
+			"Bitmeyen akış: kararsızlığın karşı kutbu.",
+			"Tek kelimeyi çoğaltınca doğruluk artmıyor.",
+			"Onay üretimi tamam, huzur üretilemedi.",
+		},
+		"xargs": {
+			"Parçaları birleştirdin; bütün yine kırılgan.",
+			"Girdi sıraya girdi, hayatın girmedi.",
+			"Argümanlar taşındı, anlam düşürüldü.",
+			"Bir borudan diğerine geçerken bile yalnızsın.",
+			"Pipeline güçlü, omuzların yorgun.",
+		},
+		"tree": {
+			"Dallar çoğaldı, kök sorusu aynı kaldı.",
+			"Hiyerarşi güzel, yön duygusu kırılgan.",
+			"Klasörler bir orman; sen hala yolunu arıyorsun.",
+			"Kökten uca baktın, anlam yine yapraksız.",
+			"Ağaç büyük, gölge soğuk.",
+		},
+		"realpath": {
+			"Gerçek yolu buldun, gerçek hedefi değil.",
+			"Mutlak path geldi, mutlak cevap yok.",
+			"Semboller çözüldü, sembollerle yaşıyorsun.",
+			"Adres netleşti, aidiyet bulanık.",
+			"Canonical oldun, tamamlanmış hissetmedin.",
+		},
+		"less": {
+			"Daha azını görmek bazen daha çok acıtır.",
+			"Sayfaları kaydırdın, içinden geçemedin.",
+			"Sessiz okuma, gürültülü düşünce.",
+			"Q ile çıkılır; alışkanlıkla değil.",
+			"Ekran kaydı, hatıra kaldı.",
+		},
+		"more": {
+			"Daha fazlası geldi; tatmin gelmedi.",
+			"Sayfa bitti, boşluk devam ediyor.",
+			"Bir sonraki ekrana geçtin, aynı duyguda kaldın.",
+			"More komutu bile bir sınır hissi.",
+			"Fazla bilgi, az yön.",
+		},
+		"make": {
+			"Bir şeyler inşa ediyorsun, kendini hariç.",
+			"Hedefler tanımlı, amaç belirsiz.",
+			"Derleme başarılıysa bile gece uzun.",
+			"Kural var, rahatlama yok.",
+			"Makefile düzgün; ruh hali dağınık.",
+		},
+		"docker": {
+			"Konteynerlerin var, kaçış kapsülü yok.",
+			"Image çekildi, ilham çekilemedi.",
+			"İzolasyon iyidir; yalnızlık değil.",
+			"Volume bağladın, bağ kuramadın.",
+			"Container ayakta, iç denge restart döngüsünde.",
+		},
+		"kubectl": {
+			"Cluster büyük, sabır küçük.",
+			"Pod'lar kalktı, enerjin pending.",
+			"Namespace değişti, hikaye değişmedi.",
+			"Replica arttı, anlam tekil kaldı.",
+			"Apply tamam, iç huzur conflict'te.",
+		},
+		"git status": {
+			"Working tree kirli; zihin çoktan öyleydi.",
+			"Değişiklik var, yön hâlâ yok.",
+			"Staged olanlar hazır, sen hazır değilsin.",
+			"Untracked dosyalar gibi düşünceler de başıboş.",
+			"Temiz çıktılar bile içeriği arındırmıyor.",
+		},
+		"git commit": {
+			"Mesaj yazdın, itiraf sayılmaz.",
+			"Bir anı daha dondurdun, zaman yine eriyor.",
+			"Hash üretildi, anlam çakıştı.",
+			"Commit attın, içindeki issue açık kaldı.",
+			"Geçmişe bir satır daha eklendi.",
+		},
+		"ls -la": {
+			"Gizli dosyaları gördün; gizli kaygılar sırada.",
+			"Noktayla başlayanlar da bir gün görünür olur.",
+			"Ayrıntı arttı, içgörü sabit.",
+			"İzinler, boyutlar, tarihler... hepsi geçici.",
+			"Uzun liste, kısa teselli.",
+		},
+		"camus": {
+			"Absürd olan dünya değil, ondan kesinlik bekleyişin.",
+			"Kaya yine yuvarlandı; sen yine itecek gücü buldun.",
+			"Anlam yoksa bile tavır var; bazen en büyük zafer bu.",
+			"Güneş sert, sorular daha sert.",
+			"İsyan ettin diye boşluk azalmaz; ama sen büyürsün.",
+		},
+		"nietzsche": {
+			"Uçuruma bakarken, uçurum da sana commit atar.",
+			"Eski değerleri yıktın; yenilerini yazmak daha zor.",
+			"Güç istenci güçlü, ama yorgunluk daemon gibi kalıcı.",
+			"Aynı günü sonsuza dek yaşamayı göze alır mıydın?",
+			"Kırılmak bazen yeniden derlenmenin önkoşuludur.",
+		},
+		"kafka": {
+			"Biletin var ama kapı yine başka bir kapıya açılıyor.",
+			"Süreç başladı; neden başladığına dair form eksik.",
+			"Masanın öbür tarafında kimse yok, sıra sana yine gelmiyor.",
+			"Bir sabah uyandın ve kendini bir hata kodu gibi hissettin.",
+			"Dava sürüyor; suç tanımı henüz yüklenmedi.",
+		},
+		"sartre": {
+			"Özgürsün; bu yüzden seçenekler bazen ağır gelir.",
+			"Seçmediğin her an da bir seçimdir.",
+			"Rol yapmak kolay, otantik kalmak pahalı.",
+			"Başkasının bakışı güçlü bir debugger'dır.",
+			"Mazeret azaltır, sorumluluk çoğaltır.",
+		},
+		"dostoyevsky": {
+			"Yeraltından konuşan sesin log seviyesi her zaman yüksek.",
+			"Vicdan bazen en sert kod incelemesidir.",
+			"Suç ve ceza arasında en uzun satır gecedir.",
+			"İnsanın içindeki mahkeme, dışarıdakinden daha kalabalık.",
+			"Merhamet bir bug fix değil, bir yön değişimidir.",
+		},
+		"plato": {
+			"Gördüğün gölgeler düşük çözünürlüklü gerçekliktir.",
+			"Mağaradan çıkmak parlak değil, önce kör edicidir.",
+			"Formlar dünyası ideal; terminal çıktısı daha dürüst.",
+			"Bilmek hatırlamaktır, unutmak ise varsayılan ayar.",
+			"Hakikat güneşi açıldı, gözler timeout verdi.",
+		},
+		"orwell": {
+			"Ekran sana bakıyor; sen de ekrana bakıyorsun.",
+			"Dil daraldıkça düşünce alanı küçülür.",
+			"Geçmişi düzenleyen, logları da yeniden yazar.",
+			"Gerçeklik denetimi başarısız; propaganda başarılı.",
+			"2+2 bazen 5 olur, yeterince yüksek sesle söylenirse.",
+		},
+		"dune": {
+			"Korku zihin katilidir; panic de öyle.",
+			"Baharat akmalı, log dönmeli.",
+			"Çöl büyük, su az, sabır kritik.",
+			"Geleceği görmek yükü azaltmaz, sadece erkene alır.",
+			"Güç dengesi bir kum tepesidir; rüzgarla değişir.",
+		},
+		"blade": {
+			"Yaşayan her an, yağmurda kaybolan bir log satırı.",
+			"Anılar gerçek olmasa da etkileri gerçek.",
+			"İnsanla makine arasında bazen sadece acı farkı var.",
+			"Parlayan neonlar, karanlık soruları gizleyemiyor.",
+			"Ömür kısa, yankı uzun.",
+		},
+		"truman": {
+			"Sahne hazır, senaryo belirsiz, kameralar açık.",
+			"Çıkış kapısı görünür oldu; cesaret henüz render ediliyor.",
+			"Gündelik rutin, çok iyi yazılmış bir dekor olabilir.",
+			"Dalgalar yükselse de kapı bir yerde durur.",
+			"Eğer görüşemezsek: günaydın, iyi günler, iyi akşamlar.",
+		},
+		"hamlet": {
+			"Çalıştırmak ya da çalıştırmamak: asıl mesele bu.",
+			"Kararsızlık en uzun if bloğudur.",
+			"Perde kapanmadan önce bir monolog daha kaldı.",
+			"Şüphe, kodun en eski refactor çağrısıdır.",
+			"Sorular çoğaldı; cevaplar sahne arkasında.",
+		},
+		"1984": {
+			"Takvim ileri gitti; özgürlük geri sardı.",
+			"Gerçeğin sürümü kurum tarafından sabitlendi.",
+			"Gözler her yerde, güven hiçbir yerde.",
+			"Dilin daralması düşüncenin diskini küçültür.",
+			"Sessiz kalmak da bir kayıt formatıdır.",
+		},
+		"sisyphus": {
+			"Taş yukarı çıktı, sonra yine tanıdık bir şekilde aşağı.",
+			"Aynı görevi tekrar etmek bazen yenilgiden değil dirençten doğar.",
+			"Döngü kırılmadı; sen güçlendin.",
+			"Zirve kısa, tırmanış uzun.",
+			"Taş ağır, omuz inatçı.",
+		},
+		"redpill": {
+			"Gerçeği istemek cesur, katlanmak daha da zor.",
+			"Ekrandaki kod akıyor; soru aynı kalıyor.",
+			"Uyanmak bir komut değil, bir bedeldir.",
+			"Mavi rahatlatır, kırmızı dönüştürür.",
+			"Simülasyonda kalmak kolay, yüzleşmek pahalı.",
+		},
+		"mood": {
+			"Ruh hali sorgulandı: dalgalı ama ayakta.",
+			"İç sistem yükte, yine de cevap veriyor.",
+			"Bugün hafif karanlık, orta seviye direnç.",
+			"Yorgunluk tespit edildi; devam gücü de tespit edildi.",
+			"Grafik düşüyor gibi, çizgi henüz kopmadı.",
 		},
 		"suicide": {
 			"Son bir şiir, son bir satır, son bir nefes.",
@@ -343,6 +649,10 @@ func main() {
 		"Beklemek... En iyi yaptığın şey, değil mi?",
 		"Klavye başında yaşlanıyorsun, her tuş vuruşu bir veda.",
 		"Ekrandaki kursör yanıp sönüyor, tıpkı umutların gibi.",
+		"Bir komut daha yaz, belki bu kez kendine denk gelirsin.",
+		"shell hazır, senin cevabın hala derleniyor.",
+		"Sessizlik timeout vermiyor, sadece uzuyor.",
+		"Parmakların bekliyor, cümlelerin saklanıyor.",
 	}
 
 	rng := rand.New(rand.NewSource(time.Now().UnixNano()))
@@ -352,6 +662,7 @@ func main() {
 	inputCh := make(chan string)
 	errCh := make(chan error, 1)
 	commandCount := 0
+	commandHistory := make(map[string]int)
 
 	go func() {
 		scanner := bufio.NewScanner(os.Stdin)
@@ -375,6 +686,9 @@ func main() {
 			continue
 		}
 		commandCount++
+		if commandCount%12 == 0 {
+			outputStyle.Printf("[Sistem notu] %d komut geride kaldı. Bosluk sabit, sen hareketlisin.\n", commandCount)
+		}
 
 		if input == "exit" {
 			outputStyle.Println("Kaçabileceğini sanman çok acizce.")
@@ -387,6 +701,7 @@ func main() {
 		}
 
 		commandName := parts[0]
+		commandHistory[commandName]++
 		args := parts[1:]
 
 		commentKey := input
@@ -401,6 +716,8 @@ func main() {
 
 		if commandName == "whoami" {
 			slowPrint(whoamiResponse(currentUser, currentOS, rng), philosophyStyle)
+		} else if commandName == "history" {
+			analyzeHistory(commandHistory, philosophyStyle, rng)
 		} else if commandName == "void" {
 			voidRitual(philosophyStyle, rng)
 		} else if commandName == "matrix" {
@@ -411,12 +728,68 @@ func main() {
 			burnEffect(outputStyle, rng)
 		} else if commandName == "mirror" {
 			mirrorRitual(philosophyStyle, currentUser, currentOS, rng)
+		} else if commandName == "rain" {
+			rainNoir(outputStyle, rng)
+		} else if commandName == "eclipse" {
+			eclipseChant(outputStyle)
+		} else if commandName == "static" {
+			staticNoise(outputStyle, rng)
+		} else if commandName == "aurora" {
+			auroraCurtain(outputStyle, rng)
+		} else if commandName == "rift" {
+			riftGlitch(outputStyle, rng)
+		} else if commandName == "comet" {
+			cometTrail(outputStyle, rng)
+		} else if commandName == "hollow" {
+			hollowTunnel(outputStyle)
+		} else if commandName == "storm" {
+			stormFlash(outputStyle, rng)
+		} else if commandName == "fracture" {
+			fractureField(outputStyle, rng)
+		} else if commandName == "orbit" {
+			orbitDrift(outputStyle)
+		} else if commandName == "neon" {
+			neonPulse(outputStyle)
+		} else if commandName == "embers" {
+			embersFall(outputStyle, rng)
+		} else if commandName == "cathedral" {
+			cathedralWindow(outputStyle, rng)
+		} else if commandName == "vhs" {
+			vhsDistortion(outputStyle, rng)
+		} else if commandName == "blackhole" {
+			blackholeCollapse(outputStyle)
+		} else if commandName == "oracle" {
+			oracleVision(philosophyStyle, rng)
+		} else if commandName == "pulse" {
+			pulseMonitor(outputStyle, rng)
+		} else if commandName == "entropy" {
+			entropyStorm(outputStyle, rng)
+		} else if commandName == "fate" {
+			fateRoulette(philosophyStyle, rng)
+		} else if commandName == "dream" {
+			dreamDrift(philosophyStyle, rng)
+		} else if commandName == "paradox" {
+			paradoxLoop(philosophyStyle, rng)
+		} else if commandName == "karma" {
+			karmaLedger(philosophyStyle, rng)
+		} else if commandName == "sisyphus" {
+			sisyphusLoop(outputStyle)
+		} else if commandName == "redpill" {
+			redPillChoice(outputStyle, rng)
+		} else if commandName == "mood" {
+			sessionMood(philosophyStyle, commandCount)
+		} else if commandName == "haiku" {
+			haikuMode(philosophyStyle, rng)
+		} else if commandName == "roulette" {
+			rouletteSpin(philosophyStyle, rng)
+		} else if commandName == "cinema" {
+			cinemaReel(philosophyStyle, rng)
 		} else if commandName == "suicide" {
 			suicideSequence(philosophyStyle, rng)
 			return
 		} else {
 			philosophical := randomResponse(responses, commentKey, commandName, rng)
-			slowPrint(philosophical, philosophyStyle)
+			slowPrint(enrichResponse(philosophical, rng), philosophyStyle)
 		}
 
 		execName := commandName
@@ -502,6 +875,48 @@ func (sw *styledWriter) Write(p []byte) (int, error) {
 	}
 
 	return len(p), nil
+}
+
+func analyzeHistory(history map[string]int, style *color.Color, rng *rand.Rand) {
+	if len(history) == 0 {
+		slowPrint("Geçmişin bomboş, tıpkı geleceğin gibi.", style)
+		return
+	}
+
+	var mostUsed string
+	var maxCount int
+	for cmd, count := range history {
+		if count > maxCount {
+			maxCount = count
+			mostUsed = cmd
+		}
+	}
+
+	analysis := map[string]string{
+		"ls":    "Sürekli etrafına bakıyorsun ama aslında hiçbir şeyi görmüyorsun.",
+		"cd":    "Gittiğin her yer aynı boşluğa çıkıyor; hareketin bir illüzyon.",
+		"rm":    "Yok etme arzun, aslında kendi varlığını silme isteğinin bir provası.",
+		"git":   "Hatalarını versiyonlarla saklıyorsun ama gerçek pişmanlık 'revert' edilemez.",
+		"cat":   "İçerikleri merak ediyorsun ama kendi iç dünyan 'empty file'.",
+		"sudo":  "Güce olan açlığın, içindeki o küçük ve korkak çocuğu gizlemeye yetmiyor.",
+		"help":  "Yardım arayışın dokümantasyonda bitiyor; oysa sorun teknik değil, ontolojik.",
+		"clear": "Ekranı her temizlediğinde geçmişini de sildiğini mi sanıyorsun? Safsata.",
+		"mkdir": "Yeni alanlar açıyorsun ama içlerini dolduracak bir anlamın yok.",
+		"ping":  "Bir cevap bekliyorsun ama evren sadece kendi sesini sana geri yolluyor.",
+	}
+
+	slowPrint("Geçmişin üzerine bir analiz...", style)
+	time.Sleep(1 * time.Second)
+
+	msg, ok := analysis[mostUsed]
+	if !ok {
+		msg = "En çok kullandığın komut '" + mostUsed + "'. Bu bile senin ne kadar tahmin edilebilir olduğunu gösteriyor."
+	}
+
+	slowPrint(msg, style)
+	if maxCount > 5 {
+		slowPrint(fmt.Sprintf("Bu komutu %d kez kullandın. Saplantıların seni tanımlıyor.", maxCount), style)
+	}
 }
 
 func slowPrint(text string, style *color.Color) {
@@ -597,6 +1012,641 @@ func mirrorRitual(style *color.Color, user string, os string, rng *rand.Rand) {
 	slowPrint("Gördüğün şey sadece bir yansıma, gerçek sen çok uzaktasın.", style)
 }
 
+func rainNoir(style *color.Color, rng *rand.Rand) {
+	rainStyles := []*color.Color{
+		color.New(color.FgHiBlack),
+		color.New(color.FgBlue, color.Faint),
+		color.New(color.FgCyan, color.Faint),
+	}
+	drops := []rune(".,'`|/:;")
+
+	style.Println("Bulutlar terminalin üstüne çöküyor...")
+	for i := 0; i < 22; i++ {
+		var b strings.Builder
+		for j := 0; j < 64; j++ {
+			if rng.Intn(100) < 28 {
+				b.WriteRune(drops[rng.Intn(len(drops))])
+			} else {
+				b.WriteRune(' ')
+			}
+		}
+
+		rainStyles[rng.Intn(len(rainStyles))].Println(b.String())
+		time.Sleep(70 * time.Millisecond)
+	}
+
+	style.Println("Yağmur dindi. Islak kalan şey yine hatıralar.")
+}
+
+func eclipseChant(style *color.Color) {
+	sunStyle := color.New(color.FgHiYellow, color.Faint)
+	style.Println("Bir tutulma başlıyor...")
+
+	sunR := 7
+	for step := 0; step <= 18; step++ {
+		moonX := -12 + step
+
+		for y := -sunR; y <= sunR; y++ {
+			var b strings.Builder
+			for x := -18; x <= 18; x++ {
+				inSun := x*x+y*y <= sunR*sunR
+				dx := x - moonX
+				inMoon := dx*dx+y*y <= sunR*sunR
+
+				switch {
+				case inSun && !inMoon:
+					b.WriteRune('@')
+				case inSun && inMoon:
+					b.WriteRune(' ')
+				default:
+					b.WriteRune(' ')
+				}
+			}
+			sunStyle.Println(b.String())
+		}
+
+		time.Sleep(65 * time.Millisecond)
+	}
+
+	style.Println("Tutulma geçti. Karanlık, bir süre daha kalacak.")
+}
+
+func staticNoise(style *color.Color, rng *rand.Rand) {
+	noiseStyles := []*color.Color{
+		color.New(color.FgHiBlack),
+		color.New(color.FgWhite, color.Faint),
+		color.New(color.FgHiWhite, color.Faint),
+	}
+	glyphs := []rune("01#%&*@?/\\-+=:.")
+
+	style.Println("CRT paraziti açıldı...")
+	for i := 0; i < 18; i++ {
+		var b strings.Builder
+		for j := 0; j < 68; j++ {
+			if rng.Intn(100) < 18 {
+				b.WriteRune(' ')
+			} else {
+				b.WriteRune(glyphs[rng.Intn(len(glyphs))])
+			}
+		}
+
+		noiseStyles[rng.Intn(len(noiseStyles))].Println(b.String())
+		time.Sleep(55 * time.Millisecond)
+	}
+
+	style.Println("Sinyal geri geldi. İçerik hâlâ kirli.")
+}
+
+func auroraCurtain(style *color.Color, rng *rand.Rand) {
+	bandStyles := []*color.Color{
+		color.New(color.FgGreen, color.Faint),
+		color.New(color.FgCyan, color.Faint),
+		color.New(color.FgHiBlue, color.Faint),
+		color.New(color.FgHiMagenta, color.Faint),
+	}
+
+	style.Println("Kutup seması açılıyor...")
+	for i := 0; i < 20; i++ {
+		var b strings.Builder
+		shift := rng.Intn(12)
+		for j := 0; j < 68; j++ {
+			if (j+shift+i)%9 < 4 {
+				b.WriteRune('~')
+			} else {
+				b.WriteRune(' ')
+			}
+		}
+
+		bandStyles[(i+rng.Intn(3))%len(bandStyles)].Println(b.String())
+		time.Sleep(70 * time.Millisecond)
+	}
+
+	style.Println("Işıklar söndü. Gece eski hâline döndü.")
+}
+
+func riftGlitch(style *color.Color, rng *rand.Rand) {
+	layerStyles := []*color.Color{
+		color.New(color.FgHiRed, color.Faint),
+		color.New(color.FgHiBlack),
+		color.New(color.FgHiWhite, color.Faint),
+	}
+	shards := []rune("<>/\\|_-")
+
+	style.Println("Ekranda bir yarık açılıyor...")
+	for i := 0; i < 16; i++ {
+		var b strings.Builder
+		cut := 12 + rng.Intn(44)
+
+		for j := 0; j < 72; j++ {
+			if j > cut-2 && j < cut+2 {
+				b.WriteRune(' ')
+				continue
+			}
+
+			if rng.Intn(100) < 25 {
+				b.WriteRune(shards[rng.Intn(len(shards))])
+			} else {
+				b.WriteRune(' ')
+			}
+		}
+
+		layerStyles[rng.Intn(len(layerStyles))].Println(b.String())
+		time.Sleep(65 * time.Millisecond)
+	}
+
+	style.Println("Yarık kapandı. Çatlak izleri kaldı.")
+}
+
+func cometTrail(style *color.Color, rng *rand.Rand) {
+	cometStyle := color.New(color.FgHiWhite, color.Faint)
+	starStyle := color.New(color.FgHiBlack)
+	width := 64
+
+	style.Println("Gökyüzü taranıyor... Bir iz beliriyor.")
+	for head := 0; head < width; head++ {
+		var b strings.Builder
+		for x := 0; x < width; x++ {
+			switch {
+			case x == head:
+				b.WriteRune('*')
+			case x < head && head-x <= 8:
+				b.WriteRune('.')
+			case rng.Intn(100) < 2:
+				b.WriteRune('+')
+			default:
+				b.WriteRune(' ')
+			}
+		}
+
+		if head%3 == 0 {
+			starStyle.Println(b.String())
+		} else {
+			cometStyle.Println(b.String())
+		}
+		time.Sleep(28 * time.Millisecond)
+	}
+
+	style.Println("Kuyruklu yıldız geçti. Dilekler yine loglanmadı.")
+}
+
+func hollowTunnel(style *color.Color) {
+	shellStyle := color.New(color.FgHiBlack)
+	style.Println("Boşluğun tüneline iniyorsun...")
+
+	for size := 30; size >= 8; size -= 2 {
+		pad := strings.Repeat(" ", (30-size)/2)
+		topBottom := "+" + strings.Repeat("-", size-2) + "+"
+		middle := "|" + strings.Repeat(" ", size-2) + "|"
+
+		shellStyle.Println(pad + topBottom)
+		shellStyle.Println(pad + middle)
+		shellStyle.Println(pad + middle)
+		shellStyle.Println(pad + middle)
+		shellStyle.Println(pad + topBottom)
+		time.Sleep(85 * time.Millisecond)
+	}
+
+	style.Println("Diptesin. Ses yok, yalnızca yankı var.")
+}
+
+func stormFlash(style *color.Color, rng *rand.Rand) {
+	cloudStyle := color.New(color.FgHiBlack)
+	boltStyle := color.New(color.FgHiWhite)
+
+	style.Println("Fırtına yığılmaya başladı...")
+	for i := 0; i < 16; i++ {
+		if rng.Intn(100) < 30 {
+			boltStyle.Println(strings.Repeat("#", 68))
+			boltStyle.Println("               \\   /\\    /       /\\          ")
+			boltStyle.Println("                \\ /  \\  /       /  \\         ")
+		} else {
+			var b strings.Builder
+			for j := 0; j < 68; j++ {
+				if rng.Intn(100) < 45 {
+					b.WriteRune('~')
+				} else {
+					b.WriteRune(' ')
+				}
+			}
+			cloudStyle.Println(b.String())
+		}
+		time.Sleep(85 * time.Millisecond)
+	}
+
+	style.Println("Gök sustu. İçindeki uğultu kalıcı.")
+}
+
+func fractureField(style *color.Color, rng *rand.Rand) {
+	shardStyle := color.New(color.FgHiBlack)
+	cutStyle := color.New(color.FgHiWhite, color.Faint)
+
+	style.Println("Yüzey çatlamaya başladı...")
+	for i := 0; i < 18; i++ {
+		var b strings.Builder
+		cutA := 15 + (i % 9)
+		cutB := 45 - (i % 11)
+
+		for j := 0; j < 70; j++ {
+			if j == cutA || j == cutB || j == cutB+1 {
+				b.WriteRune('|')
+				continue
+			}
+
+			if rng.Intn(100) < 16 {
+				b.WriteRune('/')
+			} else {
+				b.WriteRune(' ')
+			}
+		}
+
+		if i%2 == 0 {
+			cutStyle.Println(b.String())
+		} else {
+			shardStyle.Println(b.String())
+		}
+		time.Sleep(62 * time.Millisecond)
+	}
+
+	style.Println("Çatlak sabitlendi. Kırık hat, yeni norm oldu.")
+}
+
+func orbitDrift(style *color.Color) {
+	orbitStyle := color.New(color.FgHiBlue, color.Faint)
+	positions := []int{10, 13, 16, 13, 10, 7, 4, 7}
+
+	style.Println("Yörünge kuruluyor...")
+	for i := 0; i < 24; i++ {
+		var b strings.Builder
+		moon := positions[i%len(positions)]
+		for x := 0; x < 21; x++ {
+			switch {
+			case x == 10:
+				b.WriteRune('*')
+			case x == moon:
+				b.WriteRune('o')
+			default:
+				b.WriteRune(' ')
+			}
+		}
+
+		orbitStyle.Println(b.String())
+		time.Sleep(85 * time.Millisecond)
+	}
+
+	style.Println("Dönüş tamamlandı. Merkez hâlâ aynı merkez.")
+}
+
+func neonPulse(style *color.Color) {
+	neonStyles := []*color.Color{
+		color.New(color.FgHiMagenta, color.Faint),
+		color.New(color.FgHiCyan, color.Faint),
+		color.New(color.FgHiYellow, color.Faint),
+	}
+
+	style.Println("Neon nabzı başlatıldı...")
+	for i := 0; i < 24; i++ {
+		level := 8 + (i % 10)
+		pad := (30 - level) / 2
+		line := strings.Repeat(" ", pad) + strings.Repeat("=", level) + strings.Repeat(" ", pad)
+		neonStyles[i%len(neonStyles)].Println(line)
+		time.Sleep(72 * time.Millisecond)
+	}
+
+	style.Println("Neon söndü. Artık sadece artçı parlama var.")
+}
+
+func embersFall(style *color.Color, rng *rand.Rand) {
+	emberStyle := color.New(color.FgHiRed, color.Faint)
+	ashStyle := color.New(color.FgHiBlack)
+
+	style.Println("Közler havaya karışıyor...")
+	for i := 0; i < 20; i++ {
+		var b strings.Builder
+		for j := 0; j < 66; j++ {
+			r := rng.Intn(100)
+			switch {
+			case r < 3:
+				b.WriteRune('*')
+			case r < 10:
+				b.WriteRune(':')
+			case r < 18:
+				b.WriteRune('.')
+			default:
+				b.WriteRune(' ')
+			}
+		}
+
+		if i%3 == 0 {
+			emberStyle.Println(b.String())
+		} else {
+			ashStyle.Println(b.String())
+		}
+		time.Sleep(75 * time.Millisecond)
+	}
+
+	style.Println("Köz bitti. Soğuk kalan şey, sessizlik.")
+}
+
+func cathedralWindow(style *color.Color, rng *rand.Rand) {
+	glassStyles := []*color.Color{
+		color.New(color.FgHiBlue, color.Faint),
+		color.New(color.FgHiCyan, color.Faint),
+		color.New(color.FgHiYellow, color.Faint),
+		color.New(color.FgHiRed, color.Faint),
+	}
+	shards := []rune("[]<>|/")
+
+	style.Println("Dijital vitray açılıyor...")
+	for i := 0; i < 18; i++ {
+		var b strings.Builder
+		for j := 0; j < 68; j++ {
+			if j%9 == 0 {
+				b.WriteRune('|')
+				continue
+			}
+			if rng.Intn(100) < 48 {
+				b.WriteRune(shards[rng.Intn(len(shards))])
+			} else {
+				b.WriteRune(' ')
+			}
+		}
+
+		glassStyles[i%len(glassStyles)].Println(b.String())
+		time.Sleep(72 * time.Millisecond)
+	}
+
+	style.Println("Vitray kapandı. Işık kırıldı, gölge kaldı.")
+}
+
+func vhsDistortion(style *color.Color, rng *rand.Rand) {
+	ghostStyle := color.New(color.FgHiBlack)
+	trackStyle := color.New(color.FgHiWhite, color.Faint)
+	titles := []string{"NO SIGNAL", "TRACKING", "SYNC LOST", "PLAYBACK NOISE"}
+
+	style.Println("VHS katmanı yükleniyor...")
+	for i := 0; i < 16; i++ {
+		offset := rng.Intn(18)
+		headline := strings.Repeat(" ", offset) + titles[rng.Intn(len(titles))]
+		if i%2 == 0 {
+			trackStyle.Println(headline)
+		} else {
+			ghostStyle.Println(strings.Repeat("-", 68))
+		}
+		time.Sleep(84 * time.Millisecond)
+	}
+
+	style.Println("Kaset durdu. Gürültü, arşivde yaşamaya devam ediyor.")
+}
+
+func blackholeCollapse(style *color.Color) {
+	holeStyle := color.New(color.FgHiBlack)
+	style.Println("Olay ufku beliriyor...")
+
+	for width := 44; width >= 6; width -= 2 {
+		pad := (44 - width) / 2
+		line := strings.Repeat(" ", pad) + strings.Repeat("@", width)
+		holeStyle.Println(line)
+		time.Sleep(70 * time.Millisecond)
+	}
+
+	for width := 6; width <= 26; width += 4 {
+		pad := (44 - width) / 2
+		line := strings.Repeat(" ", pad) + strings.Repeat(".", width)
+		holeStyle.Println(line)
+		time.Sleep(60 * time.Millisecond)
+	}
+
+	style.Println("Işık büküldü. Geri dönen tek şey sessizlik.")
+}
+
+func oracleVision(style *color.Color, rng *rand.Rand) {
+	omens := []string{
+		"Kısa bir sevinç geliyor; yanında uzun bir düşünce bırakacak.",
+		"Bugün verdiğin küçük bir karar, yarının yükünü hafifletecek.",
+		"Aradığın cevap satır aralarında değil, satır aralarında bıraktığın nefeste.",
+		"Bir kapı kapanacak, ama bu kez gürültüsü seni korkutmayacak.",
+		"Gecikmiş bir mesaj alacaksın; içindeki fırtına bir anlığına dinecek.",
+		"Yanlış sandığın yol, seni daha doğru bir soruya götürecek.",
+	}
+
+	style.Println("Oracle modu açıldı. Sessiz ol ve dinle...")
+	time.Sleep(700 * time.Millisecond)
+
+	for i := 0; i < 3; i++ {
+		slowPrint(omens[rng.Intn(len(omens))], style)
+		time.Sleep(600 * time.Millisecond)
+	}
+}
+
+func pulseMonitor(style *color.Color, rng *rand.Rand) {
+	frames := []string{
+		"[|         ]",
+		"[|||       ]",
+		"[|||||     ]",
+		"[|||||||   ]",
+		"[||||||||| ]",
+		"[|||||||   ]",
+		"[|||||     ]",
+		"[|||       ]",
+	}
+
+	style.Println("Nabız monitörü başlatılıyor...")
+	for i, frame := range frames {
+		style.Printf("%s ritim=%d\n", frame, 62+rng.Intn(18)+(i%3))
+		time.Sleep(140 * time.Millisecond)
+	}
+	style.Println("Sinyal var. Yorumlamak sana kaldı.")
+}
+
+func entropyStorm(style *color.Color, rng *rand.Rand) {
+	glyphs := []rune("01#@$%&*?+-/")
+	style.Println("Entropi yükseliyor...")
+
+	for i := 0; i < 12; i++ {
+		var b strings.Builder
+		for j := 0; j < 52; j++ {
+			if rng.Intn(10) < 2 {
+				b.WriteRune(' ')
+				continue
+			}
+			b.WriteRune(glyphs[rng.Intn(len(glyphs))])
+		}
+		style.Println(b.String())
+		time.Sleep(90 * time.Millisecond)
+	}
+
+	style.Println("Kaos dağıldı. Geriye yine alıştığın düzen kaldı.")
+}
+
+func fateRoulette(style *color.Color, rng *rand.Rand) {
+	fortunes := []string{
+		"Bugun acacagin dosya dogru olacak, ama dogru hissettirmeyecek.",
+		"Bir log satiri gecmisini acacak, cozumu degil.",
+		"Beklenmedik bir hata, eskiden sakladigin soruyu geri getirecek.",
+		"Kisa bir sessizlik, uzun bir boslugu buyutecek.",
+		"Gec kalan bir cevap, kaybolan zamani telafi etmeyecek.",
+	}
+
+	style.Print("Kader zari atiliyor")
+	for i := 0; i < 3; i++ {
+		time.Sleep(220 * time.Millisecond)
+		style.Print(".")
+	}
+	style.Println()
+	slowPrint(fortunes[rng.Intn(len(fortunes))], style)
+}
+
+func dreamDrift(style *color.Color, rng *rand.Rand) {
+	shapes := []string{
+		"~    ~      ~",
+		"   ~    ~    ",
+		"~  ~      ~  ",
+		"    ~   ~    ",
+	}
+	whispers := []string{
+		"Ruyada bile terminal penceresi acik kalmis.",
+		"Bir satir silinmis, ama anlami hala gorunuyor.",
+		"Uyaninca hatirlamayacagin bir cevap buldun.",
+		"Yarim kalan cumleler ruyalarda tamamlanir.",
+	}
+
+	style.Println("Dream modu: dusuk frekansta dusunce akisi")
+	for i := 0; i < 6; i++ {
+		style.Println(shapes[rng.Intn(len(shapes))])
+		time.Sleep(260 * time.Millisecond)
+	}
+	slowPrint(whispers[rng.Intn(len(whispers))], style)
+}
+
+func paradoxLoop(style *color.Color, rng *rand.Rand) {
+	lines := []string{
+		"Bu cümleyi okuyorsan, bir önceki satıra henüz gelmedin.",
+		"Çıkış arıyorsun; çıkış da seni arıyor.",
+		"Döngüyü kırmak için döngünün içinde kalman gerekiyor.",
+		"Kesinlik istedikçe ihtimaller çoğalıyor.",
+		"Sonuca vardığını sandığında, girişe geri bağlanıyorsun.",
+	}
+
+	style.Println("Paradox motoru başlatıldı...")
+	for i := 0; i < 4; i++ {
+		slowPrint(lines[rng.Intn(len(lines))], style)
+		time.Sleep(350 * time.Millisecond)
+	}
+	style.Println("Döngü şimdilik durdu. Şimdilik.")
+}
+
+func karmaLedger(style *color.Color, rng *rand.Rand) {
+	entries := []string{
+		"+2 sabir",
+		"+1 merak",
+		"-2 uyku",
+		"+1 direnç",
+		"-1 acele",
+		"+2 deneyim",
+	}
+
+	style.Println("Karma defteri senkronize ediliyor...")
+	for i := 0; i < 4; i++ {
+		style.Printf("%s\n", entries[rng.Intn(len(entries))])
+		time.Sleep(180 * time.Millisecond)
+	}
+	style.Println("Net bakiye: Yorgunsun, ama versiyonun daha olgun.")
+}
+
+func sisyphusLoop(style *color.Color) {
+	frames := []string{
+		"[#         ]",
+		"[###       ]",
+		"[#####     ]",
+		"[#######   ]",
+		"[######### ]",
+	}
+
+	style.Println("Tas tepeye itiliyor...")
+	for _, frame := range frames {
+		style.Println(frame)
+		time.Sleep(150 * time.Millisecond)
+	}
+	style.Println("Tas geri yuvarlandi.")
+	for i := len(frames) - 2; i >= 0; i-- {
+		style.Println(frames[i])
+		time.Sleep(120 * time.Millisecond)
+	}
+	style.Println("Yarin yine buradasin.")
+}
+
+func redPillChoice(style *color.Color, rng *rand.Rand) {
+	style.Println("Mavi hap mi, kirmizi hap mi?")
+	time.Sleep(350 * time.Millisecond)
+
+	outcomes := []string{
+		"Mavi hap secildi: rahat bir yanilsama modu aktif.",
+		"Kirmizi hap secildi: cert truth stream acildi.",
+		"Karar veremedin: sistem seni gri alanda tuttu.",
+	}
+
+	slowPrint(outcomes[rng.Intn(len(outcomes))], style)
+	style.Println("Ekrana don. Hikaye devam ediyor.")
+}
+
+func sessionMood(style *color.Color, commandCount int) {
+	switch {
+	case commandCount < 8:
+		style.Println("Ruh hali: Isinma evresi. Merak var, huzur yok.")
+	case commandCount < 20:
+		style.Println("Ruh hali: Derinlesme evresi. Sorular cogaldi, cevaplar daraldi.")
+	case commandCount < 40:
+		style.Println("Ruh hali: Yorulma evresi. Direnc var, enerji kirik.")
+	default:
+		style.Println("Ruh hali: Uzun maraton. Kursor yanip sonuyor, sen de oyle.")
+	}
+}
+
+func haikuMode(style *color.Color, rng *rand.Rand) {
+	line1 := []string{"Bos ekran nefes", "Gece kabuk sessiz", "Kursorde bir an"}
+	line2 := []string{"parmaklarinla zaman", "komutlarin arasinda", "yanip sonen umut"}
+	line3 := []string{"yolunu tekrar cizer", "ince bir iz birakir", "sabah gibi donar"}
+
+	style.Println("Haiku ureticisi:")
+	style.Println(randomFromSlice(line1, rng))
+	style.Println(randomFromSlice(line2, rng))
+	style.Println(randomFromSlice(line3, rng))
+}
+
+func rouletteSpin(style *color.Color, rng *rand.Rand) {
+	outcomes := []string{
+		"Bugun bir hatayi erken yakalayacaksin; digeri seni gece bulacak.",
+		"Uzun bekleyis bitti sanacaksin, yeni bekleyis baslayacak.",
+		"Yanlis sandigin not, daha buyuk bir yanlisi aciga cikaracak.",
+		"Kisa mola verdiginde, dertlerin background'da calismaya devam edecek.",
+		"Geciken mesaj gelecek, icindeki sessizligi bozamayacak.",
+	}
+
+	style.Print("Roulette donuyor")
+	for i := 0; i < 4; i++ {
+		time.Sleep(180 * time.Millisecond)
+		style.Print(".")
+	}
+	style.Println()
+	slowPrint(randomFromSlice(outcomes, rng), style)
+}
+
+func cinemaReel(style *color.Color, rng *rand.Rand) {
+	quotes := []string{
+		"Perde acildi: kahraman terminale geri dondu.",
+		"Sahne 2: 'Fear is the mind-killer' satiri loglara dustu.",
+		"Arka fonda neon, on planda bir secim ekrani.",
+		"Yazar notu: Her iyi hikaye bir soruyla biter.",
+		"Final sahnesi ertelendi; karakter gelismeye devam ediyor.",
+	}
+
+	style.Println("Cinema modu:")
+	for i := 0; i < 2; i++ {
+		slowPrint(quotes[rng.Intn(len(quotes))], style)
+		time.Sleep(240 * time.Millisecond)
+	}
+}
+
 func suicideSequence(style *color.Color, rng *rand.Rand) {
 	poems := []string{
 		"Bitişim sessiz olsun,\nSatırlarım kapansın,\nIşıklar sönünce,\nHapsim son bulsun.",
@@ -650,6 +1700,22 @@ func randomFromSlice(lines []string, rng *rand.Rand) string {
 	return lines[rng.Intn(len(lines))]
 }
 
+func enrichResponse(base string, rng *rand.Rand) string {
+	if rng.Intn(100) >= 35 {
+		return base
+	}
+
+	tails := []string{
+		"Devam etmek bazen cesaret degil, aliskanliktir.",
+		"En guclu komut bile icindeki gurultuyu susturmaz.",
+		"Cikti biter, yanki bir sure daha kalir.",
+		"Bu satir gececek; agirligi kolay kolay gecmeyecek.",
+		"Karanlik tema kapanir, karanlik dusunce kapanmayabilir.",
+	}
+
+	return fmt.Sprintf("%s %s", base, tails[rng.Intn(len(tails))])
+}
+
 func resolveCurrentUser() string {
 	u, err := user.Current()
 	if err != nil {
@@ -693,7 +1759,7 @@ func printBanner(style *color.Color) {
 		style.Println(line)
 	}
 	style.Println("Existential Terminal - Acı çekmeye hoş geldin\n")
-	style.Println("Kullanılabilir komutlar: ls, cd, mkdir, sudo, whoami, clear, rm -rf, grep, top, ping, kill, pwd, cat, echo, cp, mv, date, history, uptime, uname, ssh, git, tail, head, du, df, who, chown, chmod, diff, find, sleep, curl, tar, alias, why, help, god, life, void, love, matrix, meaning, meditate, burn, mirror, suicide, exit")
+	style.Println("Kullanılabilir komutlar: ls, cd, mkdir, sudo, whoami, clear, rm, rm -rf, grep, top, ping, kill, pwd, cat, echo, cp, mv, date, history, uptime, uname, ssh, git, tail, head, du, df, who, chown, chmod, diff, find, sleep, curl, tar, alias, ps, man, vim, nano, touch, ln, wc, awk, sed, env, export, source, watch, yes, xargs, tree, realpath, less, more, make, docker, kubectl, camus, nietzsche, kafka, sartre, dostoyevsky, plato, orwell, dune, blade, truman, hamlet, 1984, sisyphus, redpill, mood, haiku, roulette, cinema, rain, eclipse, static, aurora, rift, comet, hollow, storm, fracture, orbit, neon, embers, cathedral, vhs, blackhole, why, help, god, life, void, love, matrix, meaning, meditate, burn, mirror, oracle, pulse, entropy, fate, dream, paradox, karma, suicide, exit")
 	style.Println("İpucu: sudo <komut> formatını kullanabilirsin. Örn: sudo pwd\n")
 	style.Println()
 }
@@ -720,5 +1786,12 @@ func randomResponse(responses map[string][]string, exactKey string, commandName 
 		return lines[rng.Intn(len(lines))]
 	}
 
-	return "Yine bir komut, yine ertelenen bir anlam arayışı."
+	unknown := []string{
+		fmt.Sprintf("'%s' tanınmadı. Belki de bazı cevaplar bilinçli olarak PATH dışındadır.", commandName),
+		fmt.Sprintf("'%s' bulunamadı. Bazen en önemli komut henüz adlandırılmamıştır.", commandName),
+		fmt.Sprintf("Kabuk '%s' için sessiz kaldı. Sessizlik de bir protokoldür.", commandName),
+		fmt.Sprintf("'%s' yürütülemedi. Belki de bu, bugünlük doğru sondu.", commandName),
+	}
+
+	return unknown[rng.Intn(len(unknown))]
 }

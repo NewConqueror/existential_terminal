@@ -19,6 +19,21 @@ Bu terminal, standart Linux/Unix komutlarını anlar ve çalıştırır. Ancak h
     - `burn`: Geçmişi ve ekranı alevlerle küle çevirin.
     - `meditate`: Karanlığın fısıltıları eşliğinde 10 saniyelik zorunlu sessizlik.
     - `mirror`: Aynadaki o yorgun yabancıyla tanışın.
+    - `rain`: Terminal üstüne çöken dijital yağmuru izleyin.
+    - `eclipse`: ASCII tutulma animasyonu ile ışığın kayboluşuna bakın.
+    - `static`: CRT parazitiyle sinyalin çürüyüşünü görün.
+    - `aurora`: Renkli dalgalar halinde kutup ışıklarını çağırın.
+    - `rift`: Ekranda açılan dijital yarığın glitch katmanlarını izleyin.
+    - `comet`: Kuyruklu yıldız iziyle kayan kısa bir göksel sekans çalıştırın.
+    - `hollow`: Kapanan kutularla boşluğa inen tünel efekti görün.
+    - `storm`: Şimşek parlamalarıyla dijital fırtına çağırın.
+    - `fracture`: Yüzeyi çatlatan kırık katman animasyonunu çalıştırın.
+    - `orbit`: Merkez etrafında dönen yörünge hattını izleyin.
+    - `neon`: Nabız gibi atan neon barları görün.
+    - `embers`: Dağılan köz/kor parçacıklarıyla kapanış efekti alın.
+    - `cathedral`: Renkli dijital vitray katmanlarını açın.
+    - `vhs`: Eski kaset paraziti ve senkron kaybı sekansını çalıştırın.
+    - `blackhole`: Çöken olay ufku/karadelik daralma etkisini görün.
     - `suicide`: Sistemin varlığına trajik bir şiirle son verin.
 
 ## ∅ Kurulum
@@ -78,6 +93,7 @@ Ornek komutlar:
 - `cd ..`
 - `whoami`
 - `grep`, `ping`, `top`, `kill`
+- `burn`, `mirror`, `rain`, `eclipse`, `static`, `aurora`, `rift`, `comet`, `hollow`, `storm`, `fracture`, `orbit`, `neon`, `embers`, `cathedral`, `vhs`, `blackhole`
 - `sudo <komut>`
 - `exit`
 
